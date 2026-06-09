@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hello, I'm Mohamad Megahed
+### 💻 Web Developer | Backend Specialist | AI Enthusiast
 
-<!--
-**MMA3200/MMA3200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Web Developer specialized in API design and development, with a proven track record of building secure, scalable, and high-performance systems using **FastAPI** and modern technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Skills
+- **Languages & Frameworks:** Python (Scripting, Automation), FastAPI, React.js, HTML5, CSS, JS
+- **Databases & ORM:** MySQL, PostgreSQL, MongoDB, SQLAlchemy
+- **Tools & Cloud:** Docker, AWS, Heroku, Vercel, Render, Railway
+- **Specializations:** Payment Integration (Stripe, Moyasar KSA), OAuth 2.0, JWT, Cloud Computing, SMS Operations & Authentication
+
+---
+
+### 🚀 Projects
+* **[Grooming Services Platform | MR NAI](https://mr-nai.com)**
+    * An online grooming services platform using FastAPI & React with PostgreSQL backend. Features include online booking, home service scheduling, and payment integration (Moyasar).
+* **[E-Commerce Platform | AliveFood](https://alivefood.store)**
+    * Built a professional e-commerce platform using FastAPI and React with JWT authentication. Includes a full admin dashboard for managing products, orders, users, and customer activity monitoring.
+
+---
+
+### 🔗 Connect With Me
+- 📧 **Email:** [mohamadmegahed320@gmail.com](mailto:mohamadmegahed320@gmail.com)
+- 💼 **LinkedIn:** [Mohamad Megahed](https://www.linkedin.com/in/mma320)
+- 📍 **Location:** Jeddah
+
+---
+
+### 📊 GitHub Stats
+![Mohamad's GitHub stats](https://github-readme-stats.vercel.app/api?username=MMA3200&show_icons=true&theme=radical)
+
+---
+*Looking for new challenges and collaboration opportunities!*
