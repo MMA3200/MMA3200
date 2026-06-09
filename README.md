@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Mohamad Megahed
 ### 💻 Web Developer | Backend Specialist | AI Enthusiast
 
-I am a Web Developer specialized in API design and development, with a proven track record of building secure, scalable, and high-performance systems using **FastAPI** and modern technologies.
+I am a Web Developer specialized in API design and development. I am passionate about writing **Clean, Readable, and Maintainable code**, with a strong focus on building **scalable architectures** that are easy to maintain and extend. I have a proven track record of building secure, high-performance systems using **FastAPI** and modern technologies.
 
 ---
 
@@ -9,7 +9,7 @@ I am a Web Developer specialized in API design and development, with a proven tr
 - **Languages & Frameworks:** Python (Scripting, Automation), FastAPI, React.js, HTML5, CSS, JS
 - **Databases & ORM:** MySQL, PostgreSQL, MongoDB, SQLAlchemy
 - **Tools & Cloud:** Docker, AWS (S3, Lambda, EC2), Vercel, Render, Railway, Cloudflare (Hosting, R2, Pages, Security, Workers), GCP
-- **Specializations:** Payment Integration (Stripe, Moyasar KSA), OAuth 2.0, JWT, Cloud Computing, SMS Operations & Authentication
+- **Specializations:** Clean Code Principles, Scalable Architecture, Payment Integration (Stripe, Moyasar KSA), OAuth 2.0, JWT, Cloud Computing, SMS Operations & Authentication
 
 ---
 
