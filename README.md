@@ -8,7 +8,7 @@ I am a Web Developer specialized in API design and development, with a proven tr
 ### 🛠 Technical Skills
 - **Languages & Frameworks:** Python (Scripting, Automation), FastAPI, React.js, HTML5, CSS, JS
 - **Databases & ORM:** MySQL, PostgreSQL, MongoDB, SQLAlchemy
-- **Tools & Cloud:** Docker, AWS, Heroku, Vercel, Render, Railway
+- **Tools & Cloud:** Docker, AWS (S3, Lambda, EC2), Vercel, Render, Railway, Cloudflare (Hosting, R2, Pages, Security, Workers), GCP
 - **Specializations:** Payment Integration (Stripe, Moyasar KSA), OAuth 2.0, JWT, Cloud Computing, SMS Operations & Authentication
 
 ---
